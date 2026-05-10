@@ -1,0 +1,22 @@
+{
+
+		"customizations": {
+			"vscode": {
+				"extensions": [
+					"analytic-signal.preview-pdf",
+					"ms-vsliveshare.vsliveshare",
+					"ms-vscode.cpptools",
+					"hediet.vscode-drawio",
+					"grapecity.gc-excelviewer",
+					"webfreak.debug"
+				]
+			}
+		},
+
+	
+	   "postCreateCommand": "pip3 -install pytest",
+	    "postCreateCommand":"pip3 install pycodestyle",
+  	     "postCreateCommand":"pip3 install autopep",
+	    "postCreateCommand":"pip3 install ipython"
+			 
+	}
